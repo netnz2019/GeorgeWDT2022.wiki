@@ -20,4 +20,4 @@
 ### My data will be stored in a csv file
 
 # Essential features
-### 
+### Search function to locate an individual player, live leaderboard to display players in order based on skill
