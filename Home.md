@@ -1,4 +1,29 @@
-# Brief
+# George's DT Project 2022
 ***
 
-# George's DT Project 2022
+# Brief
+
+***
+### I have decided to make a program to store and display account information for around 20 players in a videogame designed by a friend of mine. It will store each player's data, information such as: K/D/A, accuracy, average points per game etc. The program is needed for my friend as he has no way at the moment to display an individual player's account information and a leaderboard for other players to view, currently a paper version is used that is updated and posted to a group regularly.
+
+
+***
+# Stakeholder
+### My stakeholder for this is my classmate who runs a small videogame.
+
+
+***
+# Data inputs
+### Username, avg Kills, avg Deaths, avg Assists, accuracy, number of wins, number of losses, avg Points
+
+***
+# Data outputs
+### Player profile: K/D/A, ranking, accuracy, win rate, avg points, play time(hours).
+
+***
+# Data storage
+### My data will be stored in a csv file
+
+***
+# Essential features
+### 
