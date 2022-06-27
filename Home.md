@@ -14,7 +14,7 @@
 ### Username, avg Kills, avg Deaths, avg Assists, accuracy, number of wins, number of losses, avg Points
 
 # Data outputs
-### Player profile: K/D/A, ranking, accuracy, win rate, avg points, play time(hours).
+### Player profile: K/D/A, ranking, accuracy, win rate, avg points, play time(hours), png image displaying a skill graph.
 
 # Data storage
 ### My data will be stored in a csv file
