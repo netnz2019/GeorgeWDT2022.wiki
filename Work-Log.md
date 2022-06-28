@@ -1,3 +1,3 @@
 # 27th June - 1st July
 ## What I did
-### After getting the go ahead, on the 28th I had an audio call with my stakeholder and discussed the project.
+### After getting the go ahead, on the 28th I had an audio call with my stakeholder and discussed the project. The essential features other than having it function withought issues are have a search function to locate individual player accounts, a leaderboard of players and their skill level and a skill graph displaying a players abilities in an easy to understand, visually appealing way.
