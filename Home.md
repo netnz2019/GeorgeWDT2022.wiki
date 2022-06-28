@@ -20,4 +20,7 @@
 ### My data will be stored in a csv file
 
 # Essential features
-### Search function to locate an individual player, live leaderboard to display players in order based on skill
+### Search function to locate an individual player, leaderboard to display players in order based on skill, a skill graph being output which shows the skill in various areas of the game.
+
+# Nice to have features
+### Good colour scheme and layout to make it easy to understand.  
