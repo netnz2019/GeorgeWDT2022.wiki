@@ -23,4 +23,4 @@
 ### Search function to locate an individual player, leaderboard to display players in order based on skill, a skill graph being output which shows the skill in various areas of the game.
 
 # Nice to have features
-### Good colour scheme and layout to make it easy to understand.  
+### Good colour scheme and layout to make it easy to understand. Favourites function which allows you to bookmark a player's profile instead of having to search it up every time  
