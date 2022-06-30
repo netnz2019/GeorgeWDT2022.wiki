@@ -24,3 +24,9 @@
 
 # Nice to have features
 ### Good colour scheme and layout to make it easy to understand. Favourites function which allows you to bookmark a player's profile instead of having to search it up every time  
+
+***
+
+# Gui Plan
+![IMG_20220701_094218](https://user-images.githubusercontent.com/105755424/176784403-b6a79e7a-842b-465c-8588-22ac71028d3f.jpg)
+
