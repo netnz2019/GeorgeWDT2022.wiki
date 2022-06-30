@@ -28,5 +28,6 @@
 ***
 
 # Gui Plan
-![IMG_20220701_094218](https://user-images.githubusercontent.com/105755424/176784403-b6a79e7a-842b-465c-8588-22ac71028d3f.jpg)
+
+![IMG_20220701_094218](https://user-images.githubusercontent.com/105755424/176784498-0869d6ec-323b-4cee-85e0-735eb6cd8538.jpg)
 
