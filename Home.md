@@ -7,7 +7,7 @@
 
 
 # Stakeholder
-### My stakeholder for this is my classmate who runs a small videogame.
+### My stakeholder for this is my friend who runs a small videogame.
 
 
 # Data inputs
