@@ -31,3 +31,6 @@
 
 ![IMG_20220701_094218](https://user-images.githubusercontent.com/105755424/176784498-0869d6ec-323b-4cee-85e0-735eb6cd8538.jpg)
 ### This is my GUI plan, it is very simple and set out on multiple pages to make it less cluttered. The information is displayed nicely and in a way that follows common conventions of these statistic checking websites for games, such as buttons at the top of the page with a magnifying glass representing the search button, globe meaning leaderboard and star meaning favourites.
+
+# Stakeholder opinion
+### Very nice, overall covers what is needed and is layed out in a similar manner to that of other account tracker websites so a player familiar with similar layouts will be able to navigate and use the program easily.
