@@ -5,6 +5,8 @@
 
 # 4th - 8th July
 ### This week I met up with my stakeholder to show them the plan for my GUI, they really liked it as it followed a similar design and layout as other statistic checkers for games. The only concern was the complexity of the program having a skill graph output and a favorites feature. This is something I will have to assess as I go along and decide on whether or not I can include all the features, this will be decided with the stakeholder. This week I will make the GUI in NetBeans and try to get into the programming.
+![Snip 1](https://user-images.githubusercontent.com/105755424/177218198-5510f110-fc25-41bd-8e6f-76ad0bc75742.PNG)
+
 
 ***
 
