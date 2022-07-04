@@ -19,6 +19,15 @@
 # Data storage
 ### My data will be stored in a csv file
 
+# Relevant implications
+## Functionality
+### My program must work properly and accurately to fulfill the users needs.
+## Usability
+### The design needs to be legible and easy to use for a variety of people.
+## Future proofing
+### The program needs to be able to adjust to changes well and be easily adjustable code wise.
+## End-user requirements
+### The program needs to meet all the requirements and potentially the nice to have features, and it needs to operate well while they use it. It must be easy to use and solves the problem that the stakeholder had.
 # Essential features
 ### Search function to locate an individual player, leaderboard to display players in order based on skill, a skill graph being output which shows the skill in various areas of the game.
 
