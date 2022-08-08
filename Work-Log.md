@@ -18,3 +18,11 @@
 # 25th - 29th July
 ### This week after returning from the school holidays I returned to completing my GUI and will soon be ready to begin coding. I am also keeping in touch with my stakeholder, they are impressed by the GUI so far but would like slight changes to the colour and design of the panels, whereas the layout looks nice. I'm still experiencing the issue surrounding the icons and images in my program so I will keep attempting to find a solution.
 ![Capture](https://user-images.githubusercontent.com/105755424/181128258-5e07a44e-b98b-4008-8315-af71c8caee10.PNG)
+
+# 30th July
+### Today I spent some time fine tuning my GUI and attempted to solve the issue with the icons in my program however I was unsuccessful.
+
+# 1st - 5th July 
+### Finally after finishing my GUI and with the help of Trevor, the icon issue is solved, I can begin the brunt work of the code. I have also received a txt file containing the usernames, id numbers and other relevant information from my stakeholder
+![Capture](https://user-images.githubusercontent.com/105755424/183318151-d591f6ce-9ca5-4eea-8d99-dc0b2ab360cb.PNG)
+.
