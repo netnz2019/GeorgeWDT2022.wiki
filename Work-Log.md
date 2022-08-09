@@ -23,6 +23,8 @@
 ### Today I spent some time fine tuning my GUI and attempted to solve the issue with the icons in my program however I was unsuccessful.
 
 # 1st - 5th July 
-### Finally after finishing my GUI and with the help of Trevor, the icon issue is solved, I can begin the brunt work of the code. I have also received a txt file containing the usernames, id numbers and other relevant information from my stakeholder
+### Finally after finishing my GUI and with the help of Trevor, the icon issue is solved, I can begin the brunt work of the code. I have also received a txt file containing the usernames, id numbers and other relevant information from my stakeholder.
 ![Capture](https://user-images.githubusercontent.com/105755424/183318151-d591f6ce-9ca5-4eea-8d99-dc0b2ab360cb.PNG)
-.
+
+# 10th August
+### I spent some time in a video call with my stakeholder today and we decided to change up the GUI a bit. The stakeholder's only concerns were the lack of colour and interesting design, I will spend today doing a quick revamp to its design and colour as I have a double school period to work with.
